@@ -1,0 +1,6 @@
+{
+  "name": "হাসান স্টোর — আধুনিক অনলাইন শপিং",
+  "description": "হাসান স্টোর (Hasan Store) — হাতে বোনা পোশাক, ঘর সাজানোর সামগ্রী, প্রাকৃতিক রূপচর্চা ও অনুষঙ্গের বিশ্বস্ত অনলাইন শপিং ওয়েবসাইট।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
